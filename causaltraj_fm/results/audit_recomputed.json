@@ -1,0 +1,93 @@
+{
+  "fm_vs_raw": {
+    "name": "fm_vs_raw",
+    "n": 360,
+    "win_rate": 1.0,
+    "mean_gain": 0.1786,
+    "ci95": [
+      0.1695,
+      0.1879
+    ],
+    "wilcoxon_p": 9.403538623116794e-61,
+    "mean_ours": 0.6453,
+    "mean_them": 0.4667
+  },
+  "fm_vs_pca": {
+    "name": "fm_vs_pca",
+    "n": 360,
+    "win_rate": 1.0,
+    "mean_gain": 0.208,
+    "ci95": [
+      0.1959,
+      0.2207
+    ],
+    "wilcoxon_p": 9.403538623116794e-61,
+    "mean_ours": 0.6453,
+    "mean_them": 0.4373
+  },
+  "fm_vs_dpt": {
+    "name": "fm_vs_dpt",
+    "n": 360,
+    "win_rate": 0.9972,
+    "mean_gain": 0.4031,
+    "ci95": [
+      0.3907,
+      0.4157
+    ],
+    "wilcoxon_p": 9.482407794745605e-61,
+    "mean_ours": 0.6453,
+    "mean_them": 0.2422
+  },
+  "fm_vs_scvelo": {
+    "name": "fm_vs_scvelo",
+    "n": 36,
+    "win_rate": 1.0,
+    "mean_gain": 0.5188,
+    "ci95": [
+      0.4924,
+      0.5438
+    ],
+    "wilcoxon_p": 1.6795621714783797e-07,
+    "mean_ours": 0.5714,
+    "mean_them": 0.0527
+  },
+  "fm_vs_palantir": {
+    "name": "fm_vs_palantir",
+    "n": 36,
+    "win_rate": 1.0,
+    "mean_gain": 0.4722,
+    "ci95": [
+      0.4416,
+      0.5028
+    ],
+    "wilcoxon_p": 2.9103830456733704e-11,
+    "mean_ours": 0.5714,
+    "mean_them": 0.0992
+  },
+  "fm_rna_vs_raw_rna": {
+    "name": "fm_rna_vs_raw_rna",
+    "n": 360,
+    "win_rate": 0.95,
+    "mean_gain": 0.11,
+    "ci95": [
+      0.1023,
+      0.1178
+    ],
+    "wilcoxon_p": 5.738974963333567e-59,
+    "mean_ours": 0.3216,
+    "mean_them": 0.2116
+  },
+  "fm_embed_vs_raw": {
+    "name": "fm_embed_vs_raw",
+    "n": 360,
+    "win_rate": 0.3028,
+    "mean_gain": -0.1384,
+    "ci95": [
+      -0.1644,
+      -0.1118
+    ],
+    "wilcoxon_p": 6.883505550582417e-20,
+    "mean_ours": 0.3283,
+    "mean_them": 0.4667
+  }
+}

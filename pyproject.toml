@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causaltraj-fm"
+version = "0.1.0"
+description = "CausalTraj-FM: causally-grounded, multi-omic, uncertainty-aware single-cell trajectory inference"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Murari Ambati" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.0"]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.1"]
+single-cell = ["scanpy>=1.10", "anndata>=0.10", "scvelo>=0.3.4", "palantir>=1.4"]
+figures = ["matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["causaltraj", "portfolio_common"]
+
+[tool.setuptools.package-dir]
+causaltraj = "causaltraj_fm/src/causaltraj"
+portfolio_common = "common/portfolio_common"

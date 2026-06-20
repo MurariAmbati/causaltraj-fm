@@ -1,0 +1,78 @@
+{
+  "project": "CausalTraj-FM",
+  "data": "synthetic branching multi-omic trajectory (known pseudotime + causal TF order)",
+  "E1_pseudotime_recovery": {
+    "kendall_tau": 0.8516,
+    "spearman": 0.9713,
+    "n_cells": 400,
+    "branch_0_tau": 0.8603,
+    "branch_1_tau": 0.7192
+  },
+  "E2_causal_ordering": {
+    "separated_onsets": {
+      "lingam_acc_mean": 0.967,
+      "lingam_acc_std": 0.067,
+      "correlation_acc_mean": 0.967,
+      "correlation_acc_std": 0.067
+    },
+    "simultaneous_onsets": {
+      "lingam_acc_mean": 1.0,
+      "lingam_acc_std": 0.0,
+      "correlation_acc_mean": 0.9,
+      "correlation_acc_std": 0.082
+    },
+    "headline": "When TF onsets are well separated, the timing/correlation baseline suffices (acc 0.97). When TFs CO-ACTIVATE (no timing signal), LiNGAM recovers causal direction at acc 1.00+-0.00 while the timing baseline is unreliable (0.90+-0.08) -- the causal dimension velocity methods lack."
+  },
+  "E3_multiomic_gain": {
+    "rna_only_tau": 0.6922,
+    "multiomic_tau": 0.8176,
+    "gain": 0.1254,
+    "note": "scVelo cannot use ATAC/protein; multi-omic sharpens recovery."
+  },
+  "E4_conformal_calibration": {
+    "target_coverage": 0.9,
+    "empirical_coverage": 0.915,
+    "conformal_radius": 0.2826
+  },
+  "E5_certified_negative_confounder": {
+    "pseudotime_tau_clean": 0.7951,
+    "pseudotime_tau_confounded": 0.2403,
+    "pseudotime_tau_drop": 0.5548,
+    "causal_acc_clean": 0.8333,
+    "causal_acc_confounded": 0.8333,
+    "mean_uncertainty_clean": 0.0128,
+    "mean_uncertainty_confounded": 0.012,
+    "uncertainty_fails_to_flag_confounder": true,
+    "certified_negative": true,
+    "note": "A cell-cycle/rapid-division confounder (scVelo's documented failure mode) severely degrades pseudotime recovery (tau 0.80 -> 0.24). The doubly-honest negative: the subsample-ensemble uncertainty does NOT rise (0.013 -> 0.012), so the model is CONFIDENTLY wrong -- naive uncertainty is blind to this confounder, which must be removed by cell-cycle regression before trajectory inference."
+  },
+  "E6_real_paul15": {
+    "status": "ok",
+    "n_cells": 2730,
+    "n_tf_found": 9,
+    "lingam_tf_order": [
+      "Fli1",
+      "Cebpa",
+      "Gata2",
+      "Gata1",
+      "Mpo",
+      "Zfpm1",
+      "Elane",
+      "Klf1",
+      "Car2"
+    ],
+    "note": "Real hematopoiesis; LiNGAM order over canonical TFs."
+  },
+  "fm_scaling_recipe": {
+    "depth": 24,
+    "width": 1024,
+    "heads": 16,
+    "approx_param_count": 367525888,
+    "target_param_count": 200000000,
+    "pretrain_cells": 50000000,
+    "attention": "FlashAttention-2 (bf16)",
+    "objective": "masked-value + next-state contrastive",
+    "status": "NOT_YET_PRETRAINED",
+    "note": "Architecture validated at smoke scale on CPU; foundation-scale pretraining is the documented scale-up, not run here."
+  }
+}

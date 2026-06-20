@@ -1,0 +1,20 @@
+{
+  "n": 360,
+  "fm_impute_vs_scanpy_dpt": {
+    "win_rate": 0.9972,
+    "mean_gain": 0.4031,
+    "ci95": [
+      0.3907,
+      0.4157
+    ],
+    "wilcoxon_p": 9.482407794745605e-61,
+    "mean_fm": 0.6453,
+    "mean_dpt": 0.2422
+  },
+  "scanpy_dpt_vs_raw_diffusion": {
+    "mean_dpt": 0.2422,
+    "mean_raw": 0.4667,
+    "note": "DPT and our raw diffusion are both diffusion-pseudotime variants"
+  },
+  "elapsed_sec": 23.7
+}

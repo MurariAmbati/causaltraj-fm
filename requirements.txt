@@ -1,0 +1,14 @@
+# Tested core (CPU-only) — required to run the package + test suite + experiments
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+pytest>=7.0
+
+# Optional accelerators / baselines — needed to reproduce GPU training and the
+# real-package head-to-heads, but NOT required for the tested kernels (imported lazily):
+# torch>=2.1          # GPU denoising-FM training
+# scanpy>=1.10        # real datasets + scanpy DPT baseline
+# anndata>=0.10
+# scvelo>=0.3.4       # real scVelo baseline (run standalone via run_scvelo_real.py)
+# palantir>=1.4       # Palantir baseline
+# matplotlib>=3.7     # figures

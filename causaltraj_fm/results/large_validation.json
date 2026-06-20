@@ -1,0 +1,120 @@
+{
+  "project": "CausalTraj-FM",
+  "validation": "large-scale held-out grid",
+  "n_datasets": 360,
+  "n_realpkg_subset": 36,
+  "fm_training_device": "cuda",
+  "elapsed_sec": 615.8,
+  "summary": {
+    "fm_impute_vs_raw": {
+      "n": 360,
+      "win_rate": 1.0,
+      "mean_gain": 0.1786,
+      "ci95": [
+        0.1696,
+        0.188
+      ],
+      "wilcoxon_p": 0.0,
+      "mean_ours": 0.6453,
+      "mean_them": 0.4667
+    },
+    "fm_impute_vs_pca": {
+      "n": 360,
+      "win_rate": 1.0,
+      "mean_gain": 0.208,
+      "ci95": [
+        0.1958,
+        0.2202
+      ],
+      "wilcoxon_p": 0.0,
+      "mean_ours": 0.6453,
+      "mean_them": 0.4373
+    },
+    "fm_impute_vs_scvelo": {
+      "n": 36,
+      "win_rate": 1.0,
+      "mean_gain": 0.5188,
+      "ci95": [
+        0.4938,
+        0.5441
+      ],
+      "wilcoxon_p": 0.0,
+      "mean_ours": 0.5714,
+      "mean_them": 0.0527
+    },
+    "fm_impute_vs_palantir": {
+      "n": 36,
+      "win_rate": 1.0,
+      "mean_gain": 0.4722,
+      "ci95": [
+        0.4409,
+        0.502
+      ],
+      "wilcoxon_p": 0.0,
+      "mean_ours": 0.5714,
+      "mean_them": 0.0992
+    },
+    "fm_rna_impute_vs_raw_rna (missing-modality)": {
+      "n": 360,
+      "win_rate": 0.95,
+      "mean_gain": 0.11,
+      "ci95": [
+        0.1028,
+        0.118
+      ],
+      "wilcoxon_p": 0.0,
+      "mean_ours": 0.3216,
+      "mean_them": 0.2116
+    },
+    "fm_embed_vs_raw (ablation: CLS bottleneck hurts)": {
+      "n": 360,
+      "win_rate": 0.3028,
+      "mean_gain": -0.1384,
+      "ci95": [
+        -0.1642,
+        -0.1108
+      ],
+      "wilcoxon_p": 0.0,
+      "mean_ours": 0.3283,
+      "mean_them": 0.4667
+    }
+  },
+  "robustness_curves": {
+    "by_dropout": {
+      "0.2": {
+        "fm": 0.725,
+        "raw": 0.6248,
+        "fm_win_rate_vs_raw": 1.0
+      },
+      "0.35": {
+        "fm": 0.6897,
+        "raw": 0.5367,
+        "fm_win_rate_vs_raw": 1.0
+      },
+      "0.5": {
+        "fm": 0.6361,
+        "raw": 0.422,
+        "fm_win_rate_vs_raw": 1.0
+      },
+      "0.65": {
+        "fm": 0.5303,
+        "raw": 0.2832,
+        "fm_win_rate_vs_raw": 1.0
+      }
+    },
+    "by_noise": {
+      "0.08": {
+        "fm": 0.6493,
+        "raw": 0.4662
+      },
+      "0.15": {
+        "fm": 0.6455,
+        "raw": 0.4601
+      },
+      "0.25": {
+        "fm": 0.6411,
+        "raw": 0.4739
+      }
+    }
+  }
+}

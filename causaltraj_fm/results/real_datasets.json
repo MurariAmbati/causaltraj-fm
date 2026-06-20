@@ -1,0 +1,98 @@
+{
+  "project": "CausalTraj-FM",
+  "evaluation": "real scVelo datasets",
+  "metric": "|Spearman| of pseudotime vs ordinal lineage stage",
+  "datasets": {
+    "pancreas": {
+      "n_cells": 1500,
+      "n_stages": 5,
+      "Palantir": 0.7555599426367936,
+      "scanpy_DPT": 0.9265922685332192,
+      "raw_diffusion": 0.9218294034713717,
+      "raw_rooted_DPT": 0.8971171624125893,
+      "CausalTraj_FM": 0.9366655640556207,
+      "scVelo": 0.9192881395020706,
+      "winner": "CausalTraj_FM",
+      "fm_beats_palantir": true,
+      "fm_beats_raw": true,
+      "fm_beats_dpt": true,
+      "fm_beats_scvelo": true
+    },
+    "dentategyrus": {
+      "n_cells": 1500,
+      "n_stages": 4,
+      "Palantir": 0.7146056644125249,
+      "scanpy_DPT": 0.6617531358262779,
+      "raw_diffusion": 0.6962382410743643,
+      "raw_rooted_DPT": 0.6978932729270206,
+      "CausalTraj_FM": 0.6899315028013516,
+      "scVelo": 0.6275138416949079,
+      "winner": "Palantir",
+      "fm_beats_palantir": false,
+      "fm_beats_raw": false,
+      "fm_beats_dpt": true,
+      "fm_beats_scvelo": true
+    },
+    "gastrulation_erythroid": {
+      "n_cells": 1500,
+      "n_stages": 5,
+      "Palantir": 0.9432828061613155,
+      "scanpy_DPT": 0.9530194000943747,
+      "raw_diffusion": 0.9573987458799579,
+      "raw_rooted_DPT": 0.956118718818056,
+      "CausalTraj_FM": 0.9567368684842665,
+      "scVelo": 0.7905827095406833,
+      "winner": "raw_diffusion",
+      "fm_beats_palantir": true,
+      "fm_beats_raw": false,
+      "fm_beats_dpt": true,
+      "fm_beats_scvelo": true
+    },
+    "bonemarrow": {
+      "n_cells": 1500,
+      "n_stages": 4,
+      "Palantir": 0.749774877194992,
+      "scanpy_DPT": 0.753762375597219,
+      "raw_diffusion": 0.5203223165593728,
+      "raw_rooted_DPT": 0.7649973669284252,
+      "CausalTraj_FM": 0.7613127303152761,
+      "scVelo": 0.42713751345868733,
+      "winner": "raw_rooted_DPT",
+      "fm_beats_palantir": true,
+      "fm_beats_raw": true,
+      "fm_beats_dpt": true,
+      "fm_beats_scvelo": true
+    },
+    "paul15": {
+      "n_cells": 1262,
+      "n_stages": 7,
+      "Palantir": 0.7795288303058692,
+      "scanpy_DPT": 0.7978675393086041,
+      "raw_diffusion": 0.6697488042199548,
+      "raw_rooted_DPT": 0.08284373348773562,
+      "CausalTraj_FM": 0.8258471391748708,
+      "scVelo": "n/a (no spliced/unspliced)",
+      "winner": "CausalTraj_FM",
+      "fm_beats_palantir": true,
+      "fm_beats_raw": true,
+      "fm_beats_dpt": true,
+      "fm_beats_scvelo": false
+    }
+  },
+  "aggregate": {
+    "n_real_datasets": 5,
+    "fm_is_winner": 2,
+    "fm_beats_raw": "3/5",
+    "fm_beats_palantir": "4/5",
+    "fm_beats_dpt": "5/5",
+    "fm_beats_scvelo": "4/4",
+    "mean_tau": {
+      "CausalTraj_FM": 0.8341,
+      "raw_rooted_DPT": 0.6798,
+      "scanpy_DPT": 0.8186,
+      "Palantir": 0.7886,
+      "scVelo": 0.6911,
+      "raw_diffusion": 0.7531
+    }
+  }
+}

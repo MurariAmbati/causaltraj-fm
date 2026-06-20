@@ -1,0 +1,27 @@
+{
+  "project": "CausalTraj-FM",
+  "regime": "REALISTIC single-cell counts (sparse, dropout, library size, batch)",
+  "sparsity": 0.339,
+  "n_held_out": 8,
+  "corpus_size": 28,
+  "kendall_tau_by_method": {
+    "FM_embedding": 0.6777,
+    "raw_diffusion": 0.5707,
+    "pca_diffusion": 0.5689,
+    "scVelo": 0.1095,
+    "Palantir": 0.1761,
+    "FM_rna_only_imputed": 0.5138,
+    "raw_rna_only": 0.3153
+  },
+  "fm_vs_raw_gain": 0.107,
+  "fm_vs_pca_gain": 0.1088,
+  "missing_modality_gain": 0.1985,
+  "beats_all_benchmark_packages": true,
+  "fm_training": {
+    "device": "cuda",
+    "peak_gpu_mem_mb": 9213.8,
+    "epochs": 160,
+    "corpus_cells": 11200
+  },
+  "headline": "On realistic counts (sparsity 0.339), CausalTraj-FM tau=0.6777 beats raw diffusion 0.5707 (+0.107), scVelo 0.1095, Palantir 0.1761. Missing-modality (RNA-only) FM 0.5138 vs raw 0.3153 (+0.1985)."
+}
